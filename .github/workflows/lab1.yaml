@@ -1,5 +1,6 @@
 name:Devops lab workflow
-on:
+
+"on":
  workflow_dispatch:#allows manual trigger from github UI
 
 jobs:
