@@ -4,13 +4,13 @@ on:
 
 jobs:
  echo-steps:
+  runs-on:ubuntu-latest
 
- runs-on:ubuntu-latest
- steps:
- -name:first step
-  run:echo"this is the first step"
- -name:second step
-  run:echo"this is the first step"
+  steps:
+   -name:first step
+    run:echo"this is the first step"
+   -name:second step
+    run:echo"this is the first step"
 
 
 
